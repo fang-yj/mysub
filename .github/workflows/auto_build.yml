@@ -97,7 +97,6 @@ jobs:
           git push origin main
 
       - name: update myPanel
-        if: steps.check-sync.outputs.upstream_sha != steps.check-sync.outputs.current_sha
         run: |
           rm -rf tmp
           ls
